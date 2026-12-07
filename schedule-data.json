@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:53:36.491707+09:00",
+  "updatedAt": "2026-12-07T20:38:50.412012+09:00",
   "streaming": [
     {
       "type": "streaming",
@@ -275,6 +275,28 @@
       "source": "https://timetr.ee/p/ymstgakuen_streaming/3100845015920970793",
       "description": "",
       "uid": "3100845015920970793"
+    },
+    {
+      "type": "streaming",
+      "title": "らてらてちゃん（TikTok）",
+      "start": "2026-12-07T20:00:00+09:00",
+      "end": "2026-12-07T20:20:00+09:00",
+      "location": "",
+      "url": "",
+      "source": "https://timetr.ee/p/ymstgakuen_streaming/3115977824436129131",
+      "description": "",
+      "uid": "3115977824436129131"
+    },
+    {
+      "type": "streaming",
+      "title": "らてらてちゃん（YouTube）",
+      "start": "2026-12-07T20:25:00+09:00",
+      "end": "2026-12-07T20:45:00+09:00",
+      "location": "",
+      "url": "",
+      "source": "https://timetr.ee/p/ymstgakuen_streaming/3115978133984152769",
+      "description": "",
+      "uid": "3115978133984152769"
     }
   ],
   "live": [
