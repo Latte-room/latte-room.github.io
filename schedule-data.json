@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:26:47.830604+09:00",
+  "updatedAt": "2027-01-02T02:29:30.296728+09:00",
   "streaming": [
     {
       "type": "streaming",
@@ -429,6 +429,17 @@
       "source": "https://timetr.ee/p/ymstgakuen_streaming/3124991873140297158",
       "description": "",
       "uid": "3124991873140297158"
+    },
+    {
+      "type": "streaming",
+      "title": "らてらてちゃん(山下学園TikTok)",
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-02T00:00:00+09:00",
+      "location": "",
+      "url": "",
+      "source": "https://timetr.ee/p/ymstgakuen_streaming/3134283331869510693",
+      "description": "",
+      "uid": "3134283331869510693"
     }
   ],
   "live": [
